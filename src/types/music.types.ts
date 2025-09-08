@@ -1,21 +1,22 @@
-export type ID = string;
-export type ImageUrl = string;
+export type TId = string
+export type ImageUrl = string
 
 export interface IBase {
-  id: ID;
-  createdAt: string;
-  updatedAt: string;
+  id: TId
+  createdAt: string
+  updatedAt: string
 };
 
 export interface IArtist extends IBase {
-  name: string;
-  image: ImageUrl;
-  isVerified: boolean;
+  name: string
+  image: ImageUrl
+  isVerified: boolean
 }
 
 export interface ITrack extends IBase {
-  artist: IArtist;
-  title: string;
-  duration: number;
-  isPublished: boolean;
+  artist: IArtist
+  title: string
+  duration: number
+  isPublished: boolean
+  audioUrl: string
 }
